@@ -1,0 +1,26 @@
+# Unity core
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# IDE
+.vs/
+*.csproj
+*.sln
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# HEAVY FILES (IMPORTANT)
+*.psd
+*.unitypackage
+*.dds
+*.tga
+*.png
+*.jpg
+*.jpeg
